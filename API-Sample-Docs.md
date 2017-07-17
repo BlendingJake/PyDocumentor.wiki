@@ -125,143 +125,80 @@
     * ### Methods
       * #### <a name='Formatter.__init__'>__init__(self, options)</a>
         > 
-        * `options`: 
       * #### <a name='Formatter.class_body_end'>class_body_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_body_start'>class_body_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_constant'>class_constant(name, value, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `value`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_constants_end'>class_constants_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_constants_start'>class_constants_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_constants_title'>class_constants_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_doc'>class_doc(doc, indent=0)</a>
         > 
-        * `doc`: 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_end'>class_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_start'>class_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.class_title'>class_title(title, prefix="", indent=0)</a>
         > 
-        * `title`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.free_run'>free_run(self)</a>
         > 
       * #### <a name='Formatter.function_block_end'>function_block_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_block_start'>function_block_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_body_end'>function_body_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_body_start'>function_body_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_doc'>function_doc(func_doc, indent=0)</a>
         > 
-        * `func_doc`: 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_end'>function_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_parameters'>function_parameters(parameters, indent=0)</a>
         > 
-        * `parameters`: 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_return_parameter'>function_return_parameter(return_doc, indent=0)</a>
         > 
-        * `return_doc`: 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_signature'>function_signature(func_name, parameters, prefix="", indent=0)</a>
         > 
-        * `func_name`: 
-        * `parameters`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.function_start'>function_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.general_function_signature'>general_function_signature(func_name, parameters)</a>
         > 
-        * `func_name`: 
-        * `parameters`: 
       * #### <a name='Formatter.methods_title'>methods_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.module_end'>module_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.module_start'>module_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.module_title'>module_title(title, prefix="", indent=0)</a>
         > 
-        * `title`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.static_function_title'>static_function_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_body_end'>table_of_contents_body_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_body_start'>table_of_contents_body_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_class'>table_of_contents_class(name, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_class_end'>table_of_contents_class_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_class_start'>table_of_contents_class_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_constant'>table_of_contents_constant(name, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_end'>table_of_contents_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_function'>table_of_contents_function(name, static=False, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `static` (optional): 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_start'>table_of_contents_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='Formatter.table_of_contents_title'>table_of_contents_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='Formatter.top_of_file'>top_of_file(self)</a>
         > 
   * ## <a name='py_documentor.HtmlFormatter'>class HtmlFormatter</a>
@@ -271,139 +208,78 @@
     * ### Methods
       * #### <a name='HtmlFormatter.__init__'>__init__(self, options)</a>
         > 
-        * `options`: 
       * #### <a name='HtmlFormatter.class_body_end'>class_body_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_body_start'>class_body_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_constant'>class_constant(name, value, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `value`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_constants_end'>class_constants_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_constants_start'>class_constants_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_constants_title'>class_constants_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_doc'>class_doc(doc, indent=0)</a>
         > 
-        * `doc`: 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_end'>class_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_start'>class_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.class_title'>class_title(title, prefix="", indent=0)</a>
         > 
-        * `title`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.free_run'>free_run(self)</a>
         > 
       * #### <a name='HtmlFormatter.function_block_end'>function_block_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_block_start'>function_block_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_body_end'>function_body_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_body_start'>function_body_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_doc'>function_doc(func_doc, indent=0)</a>
         > 
-        * `func_doc`: 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_end'>function_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_parameters'>function_parameters(parameters, indent=0)</a>
         > 
-        * `parameters`: 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_return_parameter'>function_return_parameter(return_doc, indent=0)</a>
         > 
-        * `return_doc`: 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_signature'>function_signature(func_name, parameters, prefix="", indent=0)</a>
         > 
-        * `func_name`: 
-        * `parameters`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.function_start'>function_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.methods_title'>methods_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.module_end'>module_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.module_start'>module_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.module_title'>module_title(title, prefix="", indent=0)</a>
         > 
-        * `title`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.static_function_title'>static_function_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_body_end'>table_of_contents_body_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_body_start'>table_of_contents_body_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_class'>table_of_contents_class(name, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_class_end'>table_of_contents_class_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_class_start'>table_of_contents_class_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_constant'>table_of_contents_constant(name, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_end'>table_of_contents_end(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_function'>table_of_contents_function(name, static=False, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `static` (optional): 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_start'>table_of_contents_start(indent=0)</a>
         > 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.table_of_contents_title'>table_of_contents_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='HtmlFormatter.top_of_file'>top_of_file(self)</a>
         > 
   * ## <a name='py_documentor.MarkdownFormatter'>class MarkdownFormatter</a>
@@ -413,77 +289,36 @@
     * ### Methods
       * #### <a name='MarkdownFormatter._indentify'>_indentify(indent)</a>
         > 
-        * `indent`: 
       * #### <a name='MarkdownFormatter.class_constant'>class_constant(name, value, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `value`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.class_constants_title'>class_constants_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.class_doc'>class_doc(doc, indent=0)</a>
         > 
-        * `doc`: 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.class_title'>class_title(title, prefix="", indent=0)</a>
         > 
-        * `title`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.function_doc'>function_doc(func_doc, indent=0)</a>
         > 
-        * `func_doc`: 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.function_parameters'>function_parameters(parameters, indent=0)</a>
         > 
-        * `parameters`: 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.function_return_parameter'>function_return_parameter(return_doc, indent=0)</a>
         > 
-        * `return_doc`: 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.function_signature'>function_signature(func_name, parameters, prefix="", indent=0)</a>
         > 
-        * `func_name`: 
-        * `parameters`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.methods_title'>methods_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.module_title'>module_title(title, prefix="", indent=0)</a>
         > 
-        * `title`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.static_function_title'>static_function_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.table_of_contents_class'>table_of_contents_class(name, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.table_of_contents_constant'>table_of_contents_constant(name, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.table_of_contents_function'>table_of_contents_function(name, static=False, prefix="", indent=0)</a>
         > 
-        * `name`: 
-        * `static` (optional): 
-        * `prefix` (optional): 
-        * `indent` (optional): 
       * #### <a name='MarkdownFormatter.table_of_contents_title'>table_of_contents_title(prefix="", indent=0)</a>
         > 
-        * `prefix` (optional): 
-        * `indent` (optional): 
   * ## <a name='py_documentor.PyDocumentor'>class PyDocumentor</a>
     > 
     * ### Constants
