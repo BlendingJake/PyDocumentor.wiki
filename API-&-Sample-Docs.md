@@ -1,4 +1,16 @@
 # py_documentor
+  > py_documentor.py contains five different classes. The primary one is PyDocumentor, which uses the others.
+  >PyDocumentor gives access to a console-based program that takes Python files and creates documentation for them using
+  >class and function definitions and any available docstrings. To use, just run this module, or, create an instance of 
+  >PyDocumentor and then call its export() method.
+  >
+  >Extra information can be provided in the docstrings to help build better documentation. 
+  >:param name:, :return: both work only with functions and allow more information to be added about those items
+  >:exclude: allows a module, class, or function to not be included in the documentation
+  >:exclude_children:, :exclude_methods: both wory only for classes and allow all constants and methods, or just methods
+  >to be excluded from the documentation
+  >:include func1, func2...: only for a class, allows specific functions to be included despite an exclude_methods. This 
+  >will also override and collect a private method even if that option is False.
 ### Table of Contents
   * [`py_documentor.Formatter`](#py_documentor.Formatter)
     * [`Formatter.FILE_EXT`](#Formatter.FILE_EXT)
@@ -25,6 +37,7 @@
     * [`Formatter.function_start()`](#Formatter.function_start)
     * [`Formatter.general_function_signature()`](#Formatter.general_function_signature)
     * [`Formatter.methods_title()`](#Formatter.methods_title)
+    * [`Formatter.module_doc()`](#Formatter.module_doc)
     * [`Formatter.module_end()`](#Formatter.module_end)
     * [`Formatter.module_start()`](#Formatter.module_start)
     * [`Formatter.module_title()`](#Formatter.module_title)
@@ -175,6 +188,12 @@
         * `prefix` (optional): the parent's name
         * `indent` (optional): how much to indent
         * `return:` formatted title for the methods section
+      * #### <a name='Formatter.module_doc'>module_doc(doc, prefix="", indent=0)</a>
+        > format the docstring for the module
+        * `doc`: the doc for the module
+        * `prefix` (optional): the parent's name
+        * `indent` (optional): how much to indent
+        * `return:` the formatted docstring for the module
       * #### <a name='Formatter.module_end'>module_end(indent=0)</a>
         > Format the end of the body of the module
         * `indent` (optional): how much to indent
