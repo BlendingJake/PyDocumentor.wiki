@@ -4,12 +4,17 @@
   > class and function definitions and any available docstrings. To use, just run this module, or, create an instance of 
   > PyDocumentor and then call its export() method.
   > 
-  > Extra information can be provided in the docstrings to help build better documentation. 
+  > Extra information can be provided in the docstrings to help build better documentation.
+ 
   > :param name:, :return: both work only with functions and allow more information to be added about those items
+
   > :exclude: allows a module, class, or function to not be included in the documentation
+
   > :exclude_children: works for classes, prevents constants or methods from being documented
+
   > :exclude_methods [func1, func2...]: works for classes, allows specific methods to be excluded, or if no methods are
   > given, then all methods are excluded
+
   > :include_methods func1, func2...: only for a class, allows specific functions to be included despite an exclude_methods. 
   > This will also override and collect a private method even if that option is False.
 ### Table of Contents
